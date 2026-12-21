@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>مذاكرتي</title>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#4c6ef5">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="مذاكرتي">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f7fb;--card:#fff;--ink:#1d2233;--mu:#6b7287;--ln:#e4e7f0;--hv:#eef0f7;--blue:#4c6ef5;--green:#2fb380;--amber:#f0a30a;--coral:#f76707;--teal:#1fa5a0;--rd:#d9480f;--hl:#ffe066;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#14161d;--card:#1d2029;--ink:#eceef5;--mu:#9aa1b5;--ln:#2c3040;--hv:#252937;--blue:#7b93ff;--green:#4cc99a;--amber:#f5b83d;--coral:#ff8a3d;--teal:#3cc4be;--rd:#ff8a5c;--hl:#6b5d16;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#14161d;--card:#1d2029;--ink:#eceef5;--mu:#9aa1b5;--ln:#2c3040;--hv:#252937;--blue:#7b93ff;--green:#4cc99a;--amber:#f5b83d;--coral:#ff8a3d;--teal:#3cc4be;--rd:#ff8a5c;--hl:#6b5d16;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Readex Pro",Tahoma,"Segoe UI",sans-serif;padding:18px 16px 92px;max-width:620px;margin-inline:auto}
+h1{font-size:30px;font-weight:700;margin:2px 0 12px;line-height:1.2}
+h2{font-size:17px;font-weight:700;margin:26px 0 10px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+h2 small{font-weight:400;color:var(--mu);font-size:13px}
+.sd{width:10px;height:10px;border-radius:50%;flex:none}
+.mu{color:var(--mu);font-size:14px;margin:2px 0 8px}
+mark{background:linear-gradient(transparent 55%,var(--hl) 55%);color:inherit;padding:0 4px}
+.hero{background:color-mix(in srgb,var(--blue) 10%,var(--card));border:1px solid color-mix(in srgb,var(--blue) 25%,var(--ln));border-radius:16px;padding:16px;display:grid;gap:12px}
+.big{font-size:34px;font-weight:700;line-height:1.2}
+.cd{background:var(--card);border:1px solid var(--ln);border-inline-start:4px solid var(--ln);border-radius:12px;padding:12px 14px;margin-bottom:10px}
+.cd.mid{border-inline-start-color:var(--blue)}.cd.ok{border-inline-start-color:var(--green)}
+.hd{display:flex;gap:4px;align-items:flex-start}
+.tt{flex:1;font-weight:500;overflow-wrap:anywhere;padding-top:2px}
+.rw{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-top:10px}
+.tg{display:inline-flex;gap:6px;align-items:center;border:1.5px solid var(--ln);background:none;color:var(--mu);border-radius:20px;padding:4px 14px 4px 10px;font:inherit;font-size:14px;cursor:pointer}
+.tg i{width:16px;height:16px;border-radius:50%;border:1.5px solid currentColor;display:grid;place-items:center;font-size:11px;font-style:normal;line-height:1}
+.tg.b.on{background:color-mix(in srgb,var(--blue) 14%,var(--card));border-color:var(--blue);color:var(--blue);font-weight:500}
+.tg.g.on{background:color-mix(in srgb,var(--green) 14%,var(--card));border-color:var(--green);color:var(--green);font-weight:500}
+.tg.on i{background:currentColor}.tg.on i{color:#fff}
+.tg.b.on i{background:var(--blue);border-color:var(--blue)}.tg.g.on i{background:var(--green);border-color:var(--green)}
+.ul{font-size:13px;color:var(--mu);margin-inline:6px 2px}
+.uv{min-width:40px;border:1.5px solid var(--ln);background:none;color:var(--mu);border-radius:8px;padding:2px 0;font:inherit;font-size:13px;cursor:pointer}
+.uv.on{color:#fff;border-color:transparent;font-weight:500}
+.v25.on{background:var(--coral)}.v50.on{background:var(--amber)}.v75.on{background:var(--teal)}.v100.on{background:var(--green)}
+.nt{width:100%;display:block;margin-top:10px;background:var(--hv);border:0;border-radius:8px;padding:8px 10px;font:inherit;font-size:14px;color:inherit;resize:none;overflow:hidden}
+input{width:100%;background:var(--card);border:1px solid var(--ln);border-radius:8px;padding:8px 10px;font:inherit;color:inherit;margin:4px 0}
+textarea.add{width:100%;background:var(--card);border:1.5px dashed var(--ln);border-radius:10px;padding:10px;font:inherit;color:inherit;margin-top:6px}
+input.d{width:auto;display:inline-block;padding:3px 8px;margin:0}
+select.sl{width:100%;background:var(--card);border:1px solid var(--ln);border-radius:8px;padding:9px;font:inherit;color:inherit}
+.lk{background:none;border:0;color:var(--mu);font:inherit;font-size:14px;cursor:pointer;padding:2px 6px}
+.lk.star{font-size:20px;line-height:1.2;padding:0 4px}.lk.star.on{color:var(--amber)}
+.lk.rd{color:var(--rd)}.lk.ac{color:var(--blue);font-weight:500}
+.b{background:var(--blue);color:#fff;border:0;border-radius:10px;padding:9px 16px;font:inherit;font-weight:500;cursor:pointer}
+.b.g{background:var(--hv);color:var(--ink)}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0 4px}
+.chip{display:inline-flex;gap:7px;align-items:center;border:1.5px solid var(--ln);background:var(--card);color:var(--ink);border-radius:20px;padding:4px 14px;font:inherit;font-size:14px;cursor:pointer}
+.chip.on{border-color:var(--c);font-weight:500;background:color-mix(in srgb,var(--c) 10%,var(--card))}
+.stats{display:flex;gap:8px;margin:10px 0}
+.stats div{flex:1;background:var(--card);border:1px solid var(--ln);border-radius:12px;padding:8px 6px;text-align:center;line-height:1.3}
+.stats b{display:block;font-size:20px}.stats span{font-size:12px;color:var(--mu)}
+.bar{height:6px;background:var(--ln);border-radius:6px;overflow:hidden;margin:6px 0}.bar i{display:block;height:100%;border-radius:6px;background:var(--blue)}
+.box{background:var(--card);border:1px solid var(--ln);border-radius:12px;padding:12px;margin:10px 0}
+.rw2{display:flex;gap:10px;align-items:center;justify-content:space-between}
+.tabs{position:fixed;inset:auto 0 0 0;display:flex;background:var(--card);border-top:1px solid var(--ln);padding:0 8px calc(0px + env(safe-area-inset-bottom,0px))}
+.tb{flex:1;background:none;border:0;padding:14px 8px 12px;font:inherit;font-size:15px;color:var(--mu);cursor:pointer}
+.tb.on{color:var(--blue);font-weight:700;box-shadow:inset 0 3px 0 var(--blue)}
+.rg{position:relative;width:220px;margin:14px auto}.rg svg{display:block}
+.q0,.q1{fill:none;stroke-width:9}.q0{stroke:var(--hv)}.q1{stroke:var(--blue);stroke-linecap:round;transform:rotate(-90deg);transform-origin:100px 100px}
+.tm{position:absolute;inset:0;display:grid;place-items:center;font-size:44px;font-weight:700;direction:ltr}
+.md{display:flex;gap:8px;justify-content:center;margin:10px 0}
+.sb{display:block;color:var(--mu);font-size:12px;line-height:1.5}.sb .sd{display:inline-block;width:8px;height:8px;margin-inline-end:6px}
+.seg{display:flex;background:var(--hv);border-radius:10px;padding:3px;margin:8px 0 14px}
+.seg button{flex:1;border:0;background:none;padding:7px;border-radius:8px;font:inherit;color:var(--mu);cursor:pointer}
+.seg .on{background:var(--card);color:var(--ink);font-weight:500;box-shadow:0 1px 2px rgba(0,0,0,.1)}
+.pk{display:flex;gap:10px;align-items:center;width:100%;text-align:start;background:var(--card);border:1px solid var(--ln);border-radius:10px;padding:10px 12px;margin-bottom:6px;font:inherit;color:inherit;cursor:pointer}
+.pk span{flex:1;overflow-wrap:anywhere}.pk small{color:var(--mu);font-size:12px}
+.pk i{width:20px;height:20px;border:1.5px solid var(--mu);border-radius:5px;display:grid;place-items:center;font-size:13px;font-style:normal;line-height:1;flex:none}
+.pk.on{border-color:var(--blue);background:color-mix(in srgb,var(--blue) 10%,var(--card))}.pk.on i{background:var(--blue);border-color:var(--blue);color:#fff}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<nav class="tabs">
+<button class="tb" data-a="tab" data-i="today">النهارده</button>
+<button class="tb" data-a="tab" data-i="subs">المواد</button>
+<button class="tb" data-a="tab" data-i="err">الأخطاء</button>
+<button class="tb" data-a="tab" data-i="timer">المؤقت</button>
+</nav>
+<script>
+const $=s=>document.querySelector(s);
+let S=null;
+try{S=JSON.parse(localStorage.getItem('study2'))}catch(e){}
+S=S||{subs:[],log:{},dist:{},pin:{},skip:{}};
+const norm=()=>{S.log=S.log||{};S.dist=S.dist||{};S.pin=S.pin||{};S.skip=S.skip||{};S.subs.forEach((s,i)=>{if(s.c==null)s.c=i%5;s.lessons.forEach(x=>{if(x.st===undefined)x.st=!!x.solved})})};norm();
+const PAL=['#4c6ef5','#2fb380','#f76707','#ae3ec9','#f0a30a'];
+const save=()=>{try{localStorage.setItem('study2',JSON.stringify(S))}catch(e){}};
+const ymd=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const today=()=>ymd(new Date());
+const diff=(a,b)=>Math.round((new Date(b+'T12:00')-new Date(a+'T12:00'))/864e5);
+const addDays=(s,n)=>{const d=new Date(s+'T12:00');d.setDate(d.getDate()+n);return ymd(d)};
+const uid=()=>Math.random().toString(36).slice(2,9);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const dl=n=>n<0?'الامتحان عدّى':n==0?'الامتحان النهارده':n==1?'الامتحان بكرة':'باقي '+n+' يوم';
+const sub=id=>S.subs.find(s=>s.id==id);
+const find=id=>{for(const s of S.subs){const x=s.lessons.find(y=>y.id==id);if(x)return{s,x}}};
+const done=x=>x.st&&x.solved;
+const grow=e=>{e.style.height='auto';e.style.height=e.scrollHeight+'px'};
+const IV=[3,7,14];
+const due=x=>done(x)&&(x.rv||0)<3&&today()>=addDays(x.rd||x.on,IV[x.rv||0]);
+let BK='';
+let DAY='today',PICK=false,PK=[],PF='',PA=false;
+const dk=()=>tab=='today'&&DAY=='tom'?addDays(today(),1):today();
+const dlab=d=>d==today()?'النهارده':d==addDays(today(),-1)?'امبارح':new Date(d+'T12:00').toLocaleDateString('ar-EG',{day:'numeric',month:'long'});
+let tab='today';
+let T={kind:'f',len:25,left:1500,end:0,run:false,msg:''};
+const C=565.5;
+const cur=()=>T.run?Math.max(0,Math.round((T.end-Date.now())/1000)):T.left;
+const fmt=s=>String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0');
+function setN(id,v){find(id).x.note=v;save()}
+
+function card(x,ctx){
+ const pin=(S.pin[dk()]||[]).includes(x.id),sj=(ctx=='p'||ctx=='r'||ctx=='c')?find(x.id).s:null;
+ let a='';
+ if(ctx=='t'&&!done(x))a+=`<button class="lk" data-a="skip" data-i="${x.id}">تخطي</button>`;
+ a+=`<button class="lk star ${pin?'on':''}" data-a="pin" data-i="${x.id}" aria-label="ذاكره النهارده">${pin?'★':'☆'}</button>`;
+ if(ctx=='s')a+=`<button class="lk rd" data-a="dellesson" data-i="${x.id}" aria-label="حذف الدرس">${S.cd==x.id?'احذف؟':'×'}</button>`;
+ const us=[25,50,75,100].map(v=>`<button class="uv v${v} ${x.und==v?'on':''}" data-a="und" data-i="${x.id}" data-j="${v}">${v}</button>`).join('');
+ return `<div class="cd ${done(x)?'ok':(x.st||x.solved)?'mid':''}"><div class="hd"><span class="tt">${sj?`<small class="sb"><span class="sd" style="background:${PAL[sj.c]}"></span>${esc(sj.name)}</small>`:''}${esc(x.t)}${done(x)&&x.on?`<small class="sb">خلصته ${dlab(x.on)}</small>`:''}</span>${a}</div>
+ <div class="rw"><button class="tg b ${x.st?'on':''}" data-a="st" data-i="${x.id}"><i>${x.st?'✓':''}</i>ذاكرت</button><button class="tg g ${x.solved?'on':''}" data-a="sv" data-i="${x.id}"><i>${x.solved?'✓':''}</i>حليت</button><span class="ul">فهمي %</span>${us}</div>
+ <textarea class="nt" rows="1" oninput="setN('${x.id}',this.value);grow(this)" placeholder="ملاحظة: إيه اللي ساقط مني في الدرس ده؟">${esc(x.note||'')}</textarea></div>`;
+}
+
+function vToday(){
+ const t=today();
+ const dt=new Date().toLocaleDateString('ar-EG',{weekday:'long',day:'numeric',month:'long'});
+ if(!S.subs.length)return `<p class="mu" style="margin:0">${dt}</p><h1>النهارده</h1><div class="box"><p style="margin-top:0">ضيف موادك الأول، وأنا هقترحلك تذاكر إيه كل يوم.</p><button class="b" data-a="tab" data-i="subs">ضيف مادة</button></div>`;
+ const pinIds=S.pin[t]||[],sk=S.skip[t]||[];
+ const pins=pinIds.map(find).filter(Boolean);
+ const up=S.subs.map(s=>({s,left:diff(t,s.exam)})).filter(o=>o.left>=0).sort((a,b)=>a.left-b.left);
+ let body='',shown=pins.map(p=>p.x);
+ if(pins.length){body+=`<h2>خطتي النهارده<small>${pins.length} درس</small></h2>`+pins.map(p=>card(p.x,'p')).join('');body+=`<p style="margin:14px 0 0"><button class="lk ac" data-a="sug">${S.sug?'اخفي الاقتراحات':'اعرض اقتراحات حسب الامتحانات'}</button></p>`}
+ const showSug=!pins.length||S.sug;
+ up.forEach(o=>{
+  if(!showSug)return;
+  const L=o.s.lessons.filter(x=>!pinIds.includes(x.id));
+  const pc=o.s.lessons.length-L.length;
+  const dn=L.filter(x=>done(x)&&x.on==t),rem=L.filter(x=>!done(x));
+  const need=Math.ceil((rem.length+dn.length+pc)/Math.max(o.left,1));
+  const sg=rem.filter(x=>!sk.includes(x.id)).slice(0,Math.max(0,need-dn.length-pc));
+  const list=dn.concat(sg);shown=shown.concat(list);
+  body+=`<h2><span class="sd" style="background:${PAL[o.s.c]}"></span>${esc(o.s.name)}<small>${dl(o.left)} · فاضل ${rem.length} درس</small><button class="lk ac" data-a="start" data-i="${o.s.id}">ابدأ تركيز</button></h2>`;
+  if(list.length)body+=list.map(x=>card(x,'t')).join('')+`<p class="mu">المقترح ${need} درس في اليوم عشان تخلص قبل الامتحان. تخطّى اللي مش عايزه، أو اختار دروسك بنفسك من الزرار فوق.</p>`;
+  else body+=`<p class="mu">${rem.length?'مفيش اقتراح تاني النهارده.':o.s.lessons.length?'خلصت كل دروس المادة دي.':'مفيش دروس لسه. ضيفها من تبويب المواد.'}</p>`;
+ });
+ const pkb=`<div style="margin:14px 0 0"><button class="b" data-a="pick">+ اختار دروس النهارده</button></div>${pins.length?'':'<p class="mu" style="margin-top:8px">تحت اقتراحات حسب مواعيد امتحاناتك، أو اختار دروسك بنفسك.</p>'}`;
+ const dueL=[];S.subs.forEach(s=>s.lessons.forEach(x=>{if(due(x))dueL.push({s,x})}));
+ const ids=shown.map(x=>x.id).concat(dueL.map(o=>o.x.id));
+ let rv='';
+ if(dueL.length)rv=`<h2>مراجعة النهارده<small>${dueL.length} درس رجع ميعاده</small></h2>`+dueL.slice(0,6).map(o=>`<div class="cd"><div class="hd"><span class="tt"><small class="sb"><span class="sd" style="background:${PAL[o.s.c]}"></span>${esc(o.s.name)}</small>${esc(o.x.t)}</span><button class="b" data-a="rev" data-i="${o.x.id}">راجعت</button></div>${o.x.note?`<p class="mu" style="margin:8px 0 0">اللي كان ساقط: ${esc(o.x.note)}</p>`:''}</div>`).join('')+(dueL.length>6?`<p class="mu">وفي ${dueL.length-6} كمان بعد ما تخلص دول.</p>`:'');
+ const wk=[];
+ S.subs.forEach(s=>s.lessons.forEach(x=>{if(x.st&&x.und&&x.und<75&&!ids.includes(x.id))wk.push(x)}));
+ wk.sort((a,b)=>a.und-b.und);
+ if(wk.length)body+=`<h2>محتاجة مراجعة<small>فهمك فيها أقل من 75%</small></h2>`+wk.slice(0,5).map(x=>card(x,'r')).join('');
+ const exL=[];S.subs.forEach(s=>s.lessons.forEach(x=>{if(done(x)&&x.on==t&&!shown.includes(x))exL.push(x)}));
+ if(exL.length){shown=shown.concat(exL);body+=`<h2>خلصتهم النهارده<small>${exL.length} درس</small></h2>`+exL.map(x=>card(x,'p')).join('')}
+ const cy=carryList(t,ids);
+ if(cy.length)rv=`<h2>فاضل من قبل كده<small>${cy.length} درس مخلصتهمش</small></h2>`+cy.map(x=>card(x,'c')).join('')+`<p style="margin:0 0 6px"><button class="lk ac" data-a="carry">ضيف الكل لخطة النهارده</button></p>`+rv;
+ const tot=shown.length,dn=shown.filter(done).length;
+ let hero='';
+ if(up[0]){
+  const l=up[0].left;
+  hero=`<div class="hero"><div><div class="mu" style="margin:0">أقرب امتحان: ${esc(up[0].s.name)}</div><div class="big">${l==0?'النهارده':`<mark>${l}</mark> يوم`}</div></div>
+  <div><div class="rw2"><span class="mu" style="margin:0">اتخلص النهارده</span><b>${dn} من ${tot}</b></div><div class="bar"><i style="width:${tot?dn/tot*100:0}%"></i></div>
+  <div class="mu" style="margin:0">${tot&&dn>=tot?'خلصت اللي عليك النهارده ✓':dn?'كمّل، فاضل '+(tot-dn):'ابدأ بأي درس وعلّم على اللي خلصته'}</div></div></div>`;
+ }
+ return `<p class="mu" style="margin:0">${dt}</p><h1>النهارده</h1>${daySeg()}${hero}${pkb}${rv}${body}`;
+}
+
+function vSubs(){
+ const t=today();
+ if(!S.view||!sub(S.view))S.view=S.subs[0]&&S.subs[0].id;
+ let h=`<h1>المواد</h1><div class="chips">${S.subs.map(s=>`<button class="chip ${s.id==S.view?'on':''}" style="--c:${PAL[s.c]}" data-a="view" data-i="${s.id}"><span class="sd" style="background:${PAL[s.c]}"></span>${esc(s.name)}</button>`).join('')}<button class="chip" data-a="adding">+ مادة</button></div>`;
+ if(S.adding||!S.subs.length)h+=`<div class="box"><input id="sn" placeholder="اسم المادة"><p class="mu" style="margin-top:8px">تاريخ الامتحان</p><input id="sd" type="date" value="${addDays(t,30)}"><div style="margin-top:8px"><button class="b" data-a="addsub">أضف المادة</button></div></div>`;
+ const s=sub(S.view);
+ if(!s)return h;
+ const n=s.lessons.length,a=s.lessons.filter(x=>x.st).length,b=s.lessons.filter(x=>x.solved).length,d=s.lessons.filter(done).length;
+ const r=s.lessons.filter(x=>x.und),avg=r.length?Math.round(r.reduce((q,x)=>q+x.und,0)/r.length)+'%':'—';
+ h+=`<h2 style="font-size:22px;margin-bottom:2px"><span class="sd" style="background:${PAL[s.c]};width:14px;height:14px"></span>${esc(s.name)}</h2>
+ <p class="mu">الامتحان: <input class="d" type="date" value="${s.exam}" onchange="sub('${s.id}').exam=this.value;save();render()"> · ${dl(diff(t,s.exam))}</p>
+ <div class="stats"><div><b style="color:var(--blue)">${a}/${n}</b><span>ذاكرت</span></div><div><b style="color:var(--green)">${b}/${n}</b><span>حليت</span></div><div><b style="color:var(--amber)">${avg}</b><span>متوسط الفهم</span></div></div>
+ <div class="bar"><i style="width:${n?d/n*100:0}%;background:${PAL[s.c]}"></i></div><p class="mu">${d} درس خلصان (ذاكرته وحليته)</p>`;
+ h+=s.lessons.map(x=>card(x,'s')).join('');
+ h+=`<textarea id="nl" class="add" rows="3" placeholder="اكتب الدروس، كل درس في سطر. تقدر تلصق القايمة كلها."></textarea><div style="margin-top:8px"><button class="b" data-a="addles">أضف الدروس</button></div>
+ <p style="margin-top:28px"><button class="lk rd" data-a="delsub" data-i="${s.id}">${S.cd==s.id?'اضغط تاني لتأكيد حذف المادة':'حذف المادة'}</button></p>`;
+ return h+bkBox();
+}
+
+function carryList(t,ex){const seen=new Set(ex),o=[];for(let n=1;n<=7;n++)(S.pin[addDays(t,-n)]||[]).forEach(id=>{if(seen.has(id))return;seen.add(id);const f=find(id);if(f&&!done(f.x))o.push(f.x)});return o}
+
+function daySeg(){return `<div class="seg"><button class="${DAY=='today'?'on':''}" data-a="day" data-i="today">النهارده</button><button class="${DAY=='tom'?'on':''}" data-a="day" data-i="tom">بكرة</button></div>`}
+
+function vTom(){
+ const k=addDays(today(),1);
+ const dt=new Date(k+'T12:00').toLocaleDateString('ar-EG',{weekday:'long',day:'numeric',month:'long'});
+ const pins=(S.pin[k]||[]).map(find).filter(Boolean);
+ let h=`<p class="mu" style="margin:0">${dt}</p><h1>بكرة</h1>${daySeg()}<button class="b" data-a="pick">+ اختار دروس بكرة</button>`;
+ if(pins.length)h+=`<h2>خطة بكرة<small>${pins.length} درس</small></h2>`+pins.map(p=>card(p.x,'p')).join('')+`<p class="mu">تقدر تغيّر الخطة في أي وقت، والنجمة بتشيل الدرس منها.</p>`;
+ else h+=`<div class="box"><p style="margin:0">لسه مختارتش حاجة لبكرة. دوس على الزرار واختار دروس من أي مادة.</p></div>`;
+ return h;
+}
+
+function vPick(){
+ const lab=DAY=='tom'?'بكرة':'النهارده';
+ let h=`<h1>اختار دروس ${lab}</h1><div class="chips"><button class="chip ${PF?'':'on'}" style="--c:var(--blue)" data-a="pf" data-i="">الكل</button>${S.subs.map(s=>`<button class="chip ${PF==s.id?'on':''}" style="--c:${PAL[s.c]}" data-a="pf" data-i="${s.id}"><span class="sd" style="background:${PAL[s.c]}"></span>${esc(s.name)}</button>`).join('')}</div>`;
+ h+=`<div class="rw2" style="margin:10px 0"><button class="lk ac" data-a="pa">${PA?'اخفي الخلصانة':'اعرض الدروس الخلصانة'}</button><button class="b" data-a="pdone">تم (${PK.length})</button></div>`;
+ S.subs.filter(s=>!PF||s.id==PF).forEach(s=>{
+  const L=s.lessons.filter(x=>PA||!done(x)||PK.includes(x.id));
+  h+=`<h2><span class="sd" style="background:${PAL[s.c]}"></span>${esc(s.name)}<small>${dl(diff(today(),s.exam))}</small></h2>`;
+  h+=L.length?L.map(x=>`<button class="pk ${PK.includes(x.id)?'on':''}" data-a="pk" data-i="${x.id}"><i>${PK.includes(x.id)?'✓':''}</i><span>${esc(x.t)}</span>${done(x)?'<small>خلصان</small>':x.st?'<small>ذاكرته</small>':''}</button>`).join(''):`<p class="mu">مفيش دروس باقية في المادة دي.</p>`;
+ });
+ h+=`<div class="md" style="margin-top:16px"><button class="b" data-a="pdone">تم (${PK.length})</button><button class="b g" data-a="pcancel">إلغاء</button></div>`;
+ return h;
+}
+
+function vErr(){
+ let h=`<h1>دفتر الأخطاء</h1><p class="mu">كل اللي كتبته في خانة الملاحظة متجمع هنا. علّم على اللي اتصلّح، واللي فاضل راجعه قبل الامتحان.</p>`,any=false;
+ S.subs.forEach(s=>{
+  const L=s.lessons.filter(x=>(x.note||'').trim());
+  if(!L.length)return;any=true;
+  const op=L.filter(x=>!x.fix),fx=L.filter(x=>x.fix);
+  h+=`<h2><span class="sd" style="background:${PAL[s.c]}"></span>${esc(s.name)}<small>${op.length} لسه · ${fx.length} اتصلّح</small></h2>`;
+  h+=op.concat(fx).map(x=>`<div class="cd ${x.fix?'ok':''}" style="${x.fix?'opacity:.6':''}"><div class="hd"><span class="tt">${esc(x.t)}</span><button class="tg g ${x.fix?'on':''}" data-a="fix" data-i="${x.id}"><i>${x.fix?'✓':''}</i>اتصلّحت</button></div><p style="margin:8px 0 0;white-space:pre-wrap">${esc(x.note)}</p></div>`).join('');
+ });
+ if(!any)h+=`<div class="box"><p style="margin:0">لسه مفيش ملاحظات. لما تكتب في خانة الملاحظة تحت أي درس، هتلاقيها هنا.</p></div>`;
+ return h+bkBox();
+}
+
+function bkBox(){
+ return `<h2>نسخة احتياطية<small>بياناتك محفوظة على المتصفح ده بس</small></h2><div class="box"><p class="mu" style="margin-top:0">اضغط «اعرض النسخة» وانسخ النص واحفظه في ملاحظاتك أو ابعته لنفسك. على موبايل جديد الصقه هنا واضغط «استرجع».</p><textarea id="bk" class="add" rows="3" placeholder="الصق النسخة هنا للاسترجاع"></textarea><div class="md" style="justify-content:flex-start"><button class="b g" data-a="bkshow">اعرض النسخة</button><button class="b" data-a="bkload">استرجع</button></div><p class="mu" style="margin:0">${BK}</p></div>`;
+}
+
+function vTimer(){
+ const t=today(),l=cur(),m=S.log[t]||{},tot=Object.values(m).reduce((a,b)=>a+b,0);
+ if(!S.cur&&S.subs[0])S.cur=S.subs[0].id;
+ const op=S.subs.map(s=>`<option value="${s.id}" ${s.id==S.cur?'selected':''}>${esc(s.name)}</option>`).join('')||'<option>ضيف مادة الأول</option>';
+ const md=(k,n,lab)=>`<button class="b ${T.kind==k&&T.len==n?'':'g'}" data-a="mode" data-i="${k}" data-j="${n}">${lab}</button>`;
+ return `<h1>المؤقت</h1><p class="mu">حط الموبايل في وضع الطيران قبل ما تبدأ.</p>
+ <select class="sl" onchange="S.cur=this.value;save()">${op}</select>
+ <div class="md">${md('f',25,'تركيز 25')}${md('f',45,'تركيز 45')}${md('b',5,'راحة 5')}</div>
+ <div class="rg"><svg viewBox="0 0 200 200" width="220" height="220"><circle class="q0" cx="100" cy="100" r="90"/><circle id="ring" class="q1" cx="100" cy="100" r="90" style="stroke-dasharray:${C};stroke-dashoffset:${C*(1-l/(T.len*60))}"/></svg><div id="tm" class="tm">${fmt(l)}</div></div>
+ <p class="mu" style="text-align:center">${esc(T.msg)}</p>
+ <div class="md"><button class="b" data-a="go">${T.run?'إيقاف مؤقت':'ابدأ'}</button><button class="b g" data-a="reset">من الأول</button></div>
+ <div class="box rw2"><span>ذاكرت النهارده <b>${tot}</b> دقيقة<br><small class="mu">مرات التشتت: ${S.dist[t]||0}</small></span><button class="b g" data-a="dist">اتشتتت</button></div>`;
+}
+
+function render(){
+ $('#app').innerHTML=tab=='today'?(PICK?vPick():DAY=='tom'?vTom():vToday()):tab=='subs'?vSubs():tab=='err'?vErr():vTimer();
+ document.querySelectorAll('.tb').forEach(b=>b.classList.toggle('on',b.dataset.i==tab));
+ document.querySelectorAll('.nt').forEach(grow);
+}
+function paint(l){const m=$('#tm');if(m){m.textContent=fmt(l);$('#ring').style.strokeDashoffset=C*(1-l/(T.len*60))}}
+function finish(){
+ const t=today(),id=S.cur||(S.subs[0]&&S.subs[0].id);
+ if(T.kind=='f'&&id){S.log[t]=S.log[t]||{};S.log[t][id]=(S.log[t][id]||0)+T.len}
+ T.msg=T.kind=='f'?'خلصت جلسة ✓ خد راحة 5 دقايق.':'الراحة خلصت. يلا جلسة جديدة.';
+ T.run=false;T.left=T.len*60;save();
+ try{navigator.vibrate([300,150,300])}catch(e){}
+ render();
+}
+setInterval(()=>{if(!T.run)return;const l=cur();if(l<=0)finish();else paint(l)},500);
+
+function act(a,i,j){
+ const t=today();
+ if(a!='delsub'&&a!='dellesson')S.cd=null;
+ const f=find(i);
+ if(a=='tab'){tab=i;PICK=false}
+ else if(a=='view'){S.view=i;S.adding=false}
+ else if(a=='adding')S.adding=!S.adding;
+ else if(a=='st'||a=='sv'){const x=f.x;if(a=='st')x.st=!x.st;else x.solved=!x.solved;if(done(x)){if(!x.on){x.on=t;x.rv=0;x.rd=''}}else x.on='';save()}
+ else if(a=='und'){f.x.und=f.x.und==+j?0:+j;save()}
+ else if(a=='skip'){S.skip[t]=(S.skip[t]||[]).concat(i);save()}
+ else if(a=='pin'){const k=dk(),p=S.pin[k]||[];S.pin[k]=p.includes(i)?p.filter(z=>z!=i):p.concat(i);save()}
+ else if(a=='dellesson'){if(S.cd!=i)S.cd=i;else{f.s.lessons=f.s.lessons.filter(z=>z.id!=i);S.cd=null;save()}}
+ else if(a=='addsub'){const n=$('#sn').value.trim(),d=$('#sd').value;if(!n||!d)return;const s={id:uid(),name:n,exam:d,c:S.subs.length%5,lessons:[]};S.subs.push(s);S.view=s.id;S.adding=false;save()}
+ else if(a=='addles'){const s=sub(S.view);$('#nl').value.split('\n').map(z=>z.trim()).filter(Boolean).forEach(z=>s.lessons.push({id:uid(),t:z,st:false,solved:false,on:'',und:0,note:''}));save()}
+ else if(a=='delsub'){if(S.cd!=i)S.cd=i;else{S.subs=S.subs.filter(z=>z.id!=i);S.cd=null;save()}}
+ else if(a=='start'){S.cur=i;T={kind:'f',len:25,left:1500,end:0,run:false,msg:''};tab='timer'}
+ else if(a=='mode')T={kind:i,len:+j,left:+j*60,end:0,run:false,msg:''};
+ else if(a=='go'){if(T.run){T.left=cur();T.run=false}else{T.end=Date.now()+T.left*1000;T.run=true;T.msg=''}}
+ else if(a=='reset'){T.run=false;T.left=T.len*60;T.msg=''}
+ else if(a=='dist'){S.dist[t]=(S.dist[t]||0)+1;save()}
+ else if(a=='rev'){f.x.rv=(f.x.rv||0)+1;f.x.rd=t;save()}
+ else if(a=='carry'){const k=today(),ex=S.pin[k]||[];S.pin[k]=ex.concat(carryList(k,ex).map(x=>x.id));save()}
+ else if(a=='day'){DAY=i}
+ else if(a=='sug'){S.sug=!S.sug;save()}
+ else if(a=='pick'){PICK=true;PK=(S.pin[dk()]||[]).slice();PF='';PA=false}
+ else if(a=='pk'){PK=PK.includes(i)?PK.filter(z=>z!=i):PK.concat(i)}
+ else if(a=='pf'){PF=i}
+ else if(a=='pa'){PA=!PA}
+ else if(a=='pdone'){S.pin[dk()]=PK.slice();PICK=false;save()}
+ else if(a=='pcancel'){PICK=false}
+ else if(a=='fix'){f.x.fix=!f.x.fix;save()}
+ else if(a=='bkshow'){const js=JSON.stringify(S);BK='انسخ النص اللي في الخانة وخزنه في مكان آمن.';render();const e=$('#bk');e.value=js;e.select();try{navigator.clipboard.writeText(js).catch(()=>{})}catch(x){}return}
+ else if(a=='bkload'){try{const o=JSON.parse($('#bk').value);if(!Array.isArray(o.subs))throw 0;S=o;norm();save();BK='اتسترجعت البيانات ✓'}catch(x){BK='النص مش نسخة صحيحة. انسخها كاملة وجرب تاني.'}}
+ render();
+}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(b)act(b.dataset.a,b.dataset.i,b.dataset.j)});
+render();
+if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
+</script>
+</body>
+</html>
